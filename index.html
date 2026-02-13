@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savory Bites | Fine Dining Experience</title>
+    <meta name="description" content="Experience exquisite cuisine in an elegant atmosphere at Savory Bites. We offer a unique dining experience with locally-sourced ingredients and innovative dishes.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <meta name="theme-color" content="#1a1a1a">
+<body>
+    <!-- Header Section -->
+    <header>
+        <nav>
+            <div class="logo">Savory Bites</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#reservations" class="cta-button">Reservations</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Exquisite Dining Experience</h1>
+            <p class="tagline">Where every dish tells a story</p>
+            <div class="cta-buttons">
+                <a href="#menu" class="cta-button primary">View Menu</a>
+                <a href="#reservations" class="cta-button secondary">Book a Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Our Story</h2>
+                <p>Established in 2020, Savory Bites brings together the finest ingredients and culinary expertise to create an unforgettable dining experience. Our chef's innovative approach to traditional recipes has earned us recognition as one of the city's top dining destinations.</p>
+                <div class="signature">
+                    <img src="https://via.placeholder.com/150x50" alt="Chef's Signature">
+                    <p>Executive Chef Michael Johnson</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2>Our Menu</h2>
+            <div class="menu-categories">
+                <button class="menu-category active" data-category="starters">Starters</button>
+                <button class="menu-category" data-category="mains">Main Courses</button>
+                <button class="menu-category" data-category="desserts">Desserts</button>
+                <button class="menu-category" data-category="drinks">Drinks</button>
+            </div>
+            <div class="menu-items">
+                <!-- Menu items will be loaded here via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://source.unsplash.com/random/600x400?restaurant,food,1" alt="Restaurant Interior">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://source.unsplash.com/random/600x400?food,plating,1" alt="Signature Dish">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://source.unsplash.com/random/600x400?chef,cooking" alt="Chef in Action">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://source.unsplash.com/random/600x400?restaurant,bar" alt="Bar Area">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Gourmet Street, Foodie District<br>New York, NY 10001</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>reservations@savorybites.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="reservation-form">
+                    <h3>Make a Reservation</h3>
+                    <form id="reservationForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" required>
+                            <label for="phone">Phone Number</label>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="date" id="date" name="date" required>
+                                <label for="date">Date</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="time" id="time" name="time" required>
+                                <label for="time">Time</label>
+                            </div>
+                            <div class="form-group">
+                                <select id="guests" name="guests" required>
+                                    <option value="">Guests</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5+ People</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="cta-button primary">Book Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">Savory Bites</div>
+                <p class="copyright">&copy; 2023 Savory Bites. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Careers</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <section id="home" class="hero">
+        <div id="canvas-container"></div>
+        <div class="hero-content">
+            <h1 class="glitch" data-text="NEXUS BITES">NEXUS BITES</h1>
+            <p class="tagline">Where Cuisine Meets Innovation</p>
+            <div class="cta-container">
+                <a href="#menu" class="cta-button pulse">
+                    <span>EXPLORE MENU</span>
+                    <div class="button-border"></div>
+                </a>
+                <a href="#experience" class="cta-button secondary">
+                    <span>VIRTUAL TOUR</span>
+                    <div class="button-border"></div>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <div class="mouse"></div>
+            <p>Scroll to Discover</p>
+        </div>
+    </section>
+
+    <!-- Interactive 3D Menu Section -->
+    <section id="menu" class="menu">
+        <div class="section-header">
+            <h2 class="section-title">FUTURE MENU</h2>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="starters">Starters</button>
+                <button class="filter-btn" data-filter="mains">Mains</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="drinks">Drinks</button>
+            </div>
+        </div>
+
+        <div class="menu-3d-container">
+            <div id="menu-carousel" class="menu-carousel">
+                <!-- Menu items will be dynamically loaded here -->
+            </div>
+            <div class="menu-controls">
+                <button id="prev-dish" class="control-btn"><i class="fas fa-chevron-left"></i></button>
+                <div id="dish-info" class="dish-info">
+                    <h3 class="dish-name">Hover over a dish</h3>
+                    <p class="dish-desc">Click to view in AR</p>
+                    <div class="dish-nutrition">
+                        <span class="nutrition-item">Calories: <span class="value">-</span></span>
+                        <span class="nutrition-item">Protein: <span class="value">-</span>g</span>
+                        <span class="nutrition-item">Carbs: <span class="value">-</span>g</span>
+                    </div>
+                </div>
+                <button id="next-dish" class="control-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+
+        <!-- AR View Modal -->
+        <div id="ar-modal" class="ar-modal">
+            <div class="ar-modal-content">
+                <span class="close-ar">&times;</span>
+                <h3>View in AR</h3>
+                <div id="ar-viewer" class="ar-viewer">
+                    <p>Scan the QR code with your device's camera to view in AR</p>
+                    <div id="qrcode" class="qrcode"></div>
+                    <p class="ar-instructions">Or use the button below to launch AR experience</p>
+                    <button id="launch-ar" class="cta-button">
+                        <i class="fas fa-mobile-alt"></i> Launch AR
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Experience Section -->
+    <section id="experience" class="experience">
+        <div class="experience-container">
+            <div class="experience-content">
+                <h2>IMMERSIVE DINING</h2>
+                <p class="experience-desc">Experience your meal in a whole new dimension with our augmented reality dining experience.</p>
+                <div class="experience-features">
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-vr-cardboard"></i></div>
+                        <h4>AR Menu</h4>
+                        <p>See 3D models of our dishes before ordering</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-utensils"></i></div>
+                        <h4>Interactive Plating</h4>
+                        <p>Customize your dish presentation in AR</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-wine-glass-alt"></i></div>
+                        <h4>Wine Pairing</h4>
+                        <p>Visualize perfect pairings in 3D</p>
+                    </div>
+                </div>
+                <button id="start-experience" class="cta-button pulse">
+                    <span>START EXPERIENCE</span>
+                    <div class="button-border"></div>
+                </button>
+            </div>
+            <div class="experience-visual">
+                <div class="phone-mockup">
+                    <div class="phone-screen" id="experience-screen">
+                        <!-- AR content will be displayed here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive About Section -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2 class="section-title">OUR VISION</h2>
+                <div class="about-timeline">
+                    <div class="timeline-item" data-year="2023">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>The Beginning</h4>
+                            <p>Nexus Bites was born from a vision to revolutionize dining through technology and innovation.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2024">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>First AR Menu</h4>
+                            <p>Launched the world's first fully interactive AR dining experience.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-year="2025">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h4>Global Recognition</h4>
+                            <p>Awarded 'Most Innovative Restaurant Concept' by Culinary Tech Review.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-visual">
+                <div class="tech-stack">
+                    <div class="tech-item" data-tooltip="WebGL">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="tech-item" data-tooltip="AR Core">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="tech-item" data-tooltip="AI">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="tech-item" data-tooltip="Blockchain">
+                        <i class="fas fa-link"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-visual">
+                <div class="hologram">
+                    <div class="hologram-content">
+                        <div class="hologram-circle"></div>
+                        <div class="hologram-line"></div>
+                        <div class="hologram-text">CONNECTING...</div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-content">
+                <h2 class="section-title">STAY CONNECTED</h2>
+                <p class="contact-desc">Join our community of culinary innovators and be the first to experience the future of dining.</p>
+                
+                <form id="contact-form" class="contact-form futuristic-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required>
+                        <label for="name">Your Name</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Your Email</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <select id="interest" name="interest" required>
+                            <option value=""></option>
+                            <option value="ar">AR Dining Experience</option>
+                            <option value="private">Private Events</option>
+                            <option value="collab">Collaboration</option>
+                            <option value="press">Press Inquiry</option>
+                        </select>
+                        <label for="interest">I'm interested in</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="3" required></textarea>
+                        <label for="message">Your Message</label>
+                        <div class="form-line"></div>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>SEND TRANSMISSION</span>
+                        <div class="button-border"></div>
+                    </button>
+                </form>
+                
+                <div class="social-links">
+                    <a href="#" class="social-icon" data-tooltip="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon" data-tooltip="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon" data-tooltip="Discord"><i class="fab fa-discord"></i></a>
+                    <a href="#" class="social-icon" data-tooltip="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with Particles -->
+    <footer>
+        <div id="particles-js"></div>
+        <div class="footer-content">
+            <div class="footer-logo">NEXUS BITES</div>
+            <p>Pushing the boundaries of culinary technology</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <span>•</span>
+                <a href="#">Terms of Service</a>
+                <span>•</span>
+                <a href="#">Careers</a>
+            </div>
+            <p class="copyright">&copy; 2025 NEXUS BITES. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+        
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                hamburger.classList.remove('active');
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Menu category switching
+        const menuCategories = document.querySelectorAll('.menu-category');
+        menuCategories.forEach(category => {
+            category.addEventListener('click', () => {
+                // Remove active class from all buttons
+                menuCategories.forEach(btn => btn.classList.remove('active'));
+                // Add active class to clicked button
+                category.classList.add('active');
+                // Here you would typically load the appropriate menu items
+                // For now, we'll just log the selected category
+                console.log(`Loading ${category.dataset.category}...`);
+            });
+        });
+
+        // Form submission
+        const reservationForm = document.getElementById('reservationForm');
+        if (reservationForm) {
+            reservationForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                // Here you would typically send the form data to a server
+                alert('Thank you for your reservation! We will contact you shortly to confirm.');
+                reservationForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
